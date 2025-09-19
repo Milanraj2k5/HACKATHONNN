@@ -1,0 +1,10 @@
+{
+  "compilerOptions": {
+    "jsx": "react-jsx",
+    "module": "esnext",
+    "target": "es6",
+    "allowJs": true,
+    "checkJs": false
+  },
+  "include": ["src"]
+}
